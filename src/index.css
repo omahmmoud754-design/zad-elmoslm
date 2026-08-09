@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-cairo: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-amiri: "Amiri", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Softer Sage Green for Emerald */
+  --color-emerald-50: #f4f7f5;
+  --color-emerald-100: #e3ece6;
+  --color-emerald-200: #c8dacd;
+  --color-emerald-300: #a3c1b0;
+  --color-emerald-400: #7ba38d;
+  --color-emerald-500: #58856c;
+  --color-emerald-600: #436954;
+  --color-emerald-700: #365544;
+  --color-emerald-800: #2d4538;
+  --color-emerald-900: #25392e;
+  --color-emerald-950: #1b2a22;
+
+  /* Softer Teal */
+  --color-teal-50: #f2f8f8;
+  --color-teal-100: #dfefee;
+  --color-teal-200: #c1e0de;
+  --color-teal-300: #97cbc8;
+  --color-teal-400: #6ca8a4;
+  --color-teal-500: #4d8985;
+  --color-teal-600: #3b6b68;
+  --color-teal-700: #325654;
+  --color-teal-800: #2a4745;
+  --color-teal-900: #243b3a;
+  --color-teal-950: #192a29;
+
+  /* Soft Warm Neutral for Gray */
+  --color-gray-50: #faf8f5;
+  --color-gray-100: #f2efe9;
+  --color-gray-200: #e4dfd8;
+  --color-gray-300: #d0c8c0;
+  --color-gray-400: #b4a89d;
+  --color-gray-500: #8b7d72;
+  --color-gray-600: #6b5d53;
+  --color-gray-700: #50443c;
+  --color-gray-800: #3a322c;
+  --color-gray-900: #241f1b;
+  --color-gray-950: #16120f;
+
+  /* Map Slate to same Warm Neutrals */
+  --color-slate-50: var(--color-gray-50);
+  --color-slate-100: var(--color-gray-100);
+  --color-slate-200: var(--color-gray-200);
+  --color-slate-300: var(--color-gray-300);
+  --color-slate-400: var(--color-gray-400);
+  --color-slate-500: var(--color-gray-500);
+  --color-slate-600: var(--color-gray-600);
+  --color-slate-700: var(--color-gray-700);
+  --color-slate-800: var(--color-gray-800);
+  --color-slate-900: var(--color-gray-900);
+  --color-slate-950: var(--color-gray-950);
+
+  /* Soft Off-White for pure white to reduce glare */
+  --color-white: #fcfbfa;
+}
+
+body {
+  font-family: var(--font-cairo);
+  background-color: var(--color-gray-950);
+  color: var(--color-gray-200);
+}
+
+.dark body {
+  background-color: var(--color-emerald-950);
+  color: var(--color-gray-200);
+}
+
+.font-amiri {
+  font-family: var(--font-amiri);
+}
+
+.font-cairo {
+  font-family: var(--font-cairo);
+}
+
+/* Custom scrollbar for beautiful UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-400);
+}
