@@ -17,8 +17,8 @@ jobs:
       with:
         node-version: 18
 
-    - name:  Install dependencies
-      run: npm install --include=optional --force
+    - name: Install dependencies
+      run: npm install --legacy-peer-deps
 
     - name: Build Web App
       run: npm run build
@@ -29,9 +29,12 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Add Capacitor Android
+    - name: Install Capacitor CLI
+      run: npm install @capacitor/core @capacitor/cli @capacitor/android
+
+    - name: Init and Add Android Platform
       run: |
-        npx cap init zad-app --web-dir dist --yes
+        npx cap init "Zad App" com.zad.app --web-dir dist --yes
         npx cap add android
         npx cap sync android
 
